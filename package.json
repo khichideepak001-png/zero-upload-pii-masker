@@ -1,0 +1,37 @@
+{
+  "name": "zero-upload-pii-masker",
+  "version": "1.0.0",
+  "description": "Zero-dependency local CLI & library to redact PII (emails, phones, IPv4, API keys, cards) before sharing logs or prompts with AI.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "zero-upload-pii-masker": "./bin/cli.mjs",
+    "pii-mask": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "pii",
+    "redaction",
+    "anonymizer",
+    "privacy",
+    "cli",
+    "llm",
+    "security",
+    "zero-dependency"
+  ],
+  "author": "TransformTools Studio <transformtools.studio@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://devtransform.pages.dev/convert/ai-pii-anonymizer/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khichideepak001-png/zero-upload-pii-masker.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
