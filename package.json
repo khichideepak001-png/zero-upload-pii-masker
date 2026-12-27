@@ -8,8 +8,8 @@
     ".": "./src/index.mjs"
   },
   "bin": {
-    "zero-upload-pii-masker": "./bin/cli.mjs",
-    "pii-mask": "./bin/cli.mjs"
+    "zero-upload-pii-masker": "bin/cli.mjs",
+    "pii-mask": "bin/cli.mjs"
   },
   "scripts": {
     "test": "node --test"
@@ -29,7 +29,7 @@
   "homepage": "https://devtransform.pages.dev/convert/ai-pii-anonymizer/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/khichideepak001-png/zero-upload-pii-masker.git"
+    "url": "git+https://github.com/khichideepak001-png/zero-upload-pii-masker.git"
   },
   "engines": {
     "node": ">=18.0.0"
